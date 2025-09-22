@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oh Service - Account</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="account.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="logo">Oh <span>Service</span></div>
+        <nav class="sidebar-nav">
+            <a href="index.html" class="sidebar-link">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="video-training.html" class="sidebar-link">
+                <i class="fas fa-video"></i>
+                <span>Video training</span>
+            </a>
+            <a href="audio-training.html" class="sidebar-link">
+                <i class="fas fa-music"></i>
+                <span>Audio training</span>
+            </a>
+            <a href="account.html" class="sidebar-link active">
+                <i class="fas fa-user"></i>
+                <span>Account</span>
+            </a>
+        </nav>
+        <div class="user-section">
+            <div class="user-avatar">
+                <i class="fas fa-user"></i>
+            </div>
+            <div class="user-name" id="sidebarUserName">Guest</div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <div class="content-header">
+            <h1 class="page-title">Account Settings</h1>
+            <p class="page-subtitle">Manage your profile and preferences</p>
+        </div>
+        
+        <div class="account-container">
+            
+            <div class="account-section">
+                <h2 class="section-title">Account</h2>
+                <div class="form-group">
+                    <div class="form-row">
+                        <label class="form-label">Name</label>
+                        <input type="text" class="form-input" id="userName" placeholder="Enter your name">
+                    </div>
+                    <div class="form-row">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-input" id="userEmail" placeholder="Enter your email">
+                    </div>
+                </div>
+                <button class="btn btn-primary" id="saveProfileBtn">Save Changes</button>
+            </div>
+            
+           
+            <div class="account-section">
+                <h2 class="section-title">Support service</h2>
+                <div class="support-info">
+                    <p>If you need help, contact our support team:</p>
+                    <p>Email: ohservice4g@gmail.com</p>
+                </div>
+                <button class="btn btn-outline" id="contactSupportBtn">Contact Support</button>
+            </div>
+            
+            <div class="account-section delete-section">
+                <h2 class="section-title">Danger Zone</h2>
+                <div class="form-group">
+                    <p class="delete-warning">These actions are irreversible. Please proceed with caution.</p>
+                    <div class="form-row">
+                        <button class="btn btn-outline" id="logoutBtn">LOG OUT</button>
+                        <button class="btn btn-danger" id="deleteAccountBtn">DELETE ACCOUNT</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="account.js"></script>
+</body>
+</html>

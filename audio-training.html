@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oh Service - Audio Training</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="audio-training.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="logo">Oh <span>Service</span></div>
+        <nav class="sidebar-nav">
+            <a href="index.html" class="sidebar-link">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="video-training.html" class="sidebar-link">
+                <i class="fas fa-video"></i>
+                <span>Video training</span>
+            </a>
+            <a href="audio-training.html" class="sidebar-link active">
+                <i class="fas fa-music"></i>
+                <span>Audio training</span>
+            </a>
+            <a href="account.html" class="sidebar-link">
+                <i class="fas fa-user"></i>
+                <span>Account</span>
+            </a>
+        </nav>
+        <div class="user-section">
+            <div class="user-avatar">
+                <i class="fas fa-user"></i>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <div class="content-header">
+            <h1 class="page-title">Audio Training</h1>
+            <p class="page-subtitle">Learn on the go with our audio guides</p>
+        </div>
+        
+        <div class="audio-lessons">
+            <div class="lesson-card">
+                <div class="lesson-header">
+                    <div>
+                        <span class="lesson-number">Lesson 1</span>
+                        <h3 class="lesson-title"><i class="fas fa-comments lesson-icon"></i> Greetings and Introductions</h3>
+                    </div>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="lesson-content">
+                    <div class="lesson-description">
+                        <p>Learn how to properly greet people and introduce yourself in various situations. This lesson covers formal and informal greetings, basic introductions, and common phrases used when meeting new people.</p>
+                    </div>
+                    <div class="lesson-audio">
+                        <div class="youtube-video">
+                            <iframe width="100%" height="100%" src="https://www.youtube.com/embed/T8ZPTCJG1b0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <div class="audio-controls">
+                            <div class="audio-info">
+                                <div class="audio-title">Greetings and Introductions Video</div>
+                                <div class="audio-duration">YouTube Short</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="lesson-card">
+                <div class="lesson-header">
+                    <div>
+                        <span class="lesson-number">Lesson 2</span>
+                        <h3 class="lesson-title"><i class="fas fa-clipboard-check lesson-icon"></i> Request a decision</h3>
+                    </div>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="lesson-content">
+                    <div class="lesson-description">
+                        <p>Master the art of requesting decisions and making polite inquiries. This lesson teaches you how to ask for decisions, make suggestions, and respond appropriately in professional and personal contexts.</p>
+                    </div>
+                    <div class="lesson-audio">
+                        <div class="audio-controls">
+                            <button class="play-btn" data-audio="audio2">
+                                <i class="fas fa-play"></i>
+                            </button>
+                            <div class="audio-info">
+                                <div class="audio-title">Request a decision</div>
+                                <div class="audio-duration">18:45</div>
+                            </div>
+                        </div>
+                        <audio id="audio2">
+                            <source src="#" type="audio/mpeg">
+                            Your browser does not support the audio element.
+                        </audio>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="lesson-card">
+                <div class="lesson-header">
+                    <div>
+                        <span class="lesson-number">Lesson 3</span>
+                        <h3 class="lesson-title"><i class="fas fa-utensils lesson-icon"></i> Ordering Food</h3>
+                    </div>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="lesson-content">
+                    <div class="lesson-description">
+                        <p>Learn essential phrases and vocabulary for ordering food in restaurants, cafes, and other dining establishments. This lesson covers menu reading, special requests, and polite dining conversation.</p>
+                    </div>
+                    <div class="lesson-audio">
+                        <div class="audio-controls">
+                            <button class="play-btn" data-audio="audio3">
+                                <i class="fas fa-play"></i>
+                            </button>
+                            <div class="audio-info">
+                                <div class="audio-title">Ordering Food</div>
+                                <div class="audio-duration">22:15</div>
+                            </div>
+                        </div>
+                        <audio id="audio3">
+                            <source src="#" type="audio/mpeg">
+                            Your browser does not support the audio element.
+                        </audio>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="audio-training.js"></script>
+</body>
+</html>

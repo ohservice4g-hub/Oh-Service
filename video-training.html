@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oh Service - Video Training</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="video-training.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="logo">Oh <span>Service</span></div>
+        
+        <nav class="sidebar-nav">
+            <a href="index.html" class="sidebar-link">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="video-training.html" class="sidebar-link active">
+                <i class="fas fa-video"></i>
+                <span>Video training</span>
+            </a>
+            <a href="audio-training.html" class="sidebar-link">
+                <i class="fas fa-music"></i>
+                <span>Audio training</span>
+            </a>
+            <a href="account.html" class="sidebar-link">
+                <i class="fas fa-user"></i>
+                <span>Account</span>
+            </a>
+        </nav>
+        
+        <div class="user-section">
+            <div class="user-avatar">
+                <i class="fas fa-user"></i>
+            </div>
+            <div class="user-name">User</div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <div class="content-header">
+            <h1 class="page-title">Video Training</h1>
+            <p class="page-subtitle">Learn how to use household appliances with our video tutorials</p>
+        </div>
+
+        <div class="video-cards">
+            <div class="video-card" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                <div class="video-thumbnail">
+                    <i class="fas fa-washing-machine"></i>
+                    <div class="play-overlay">
+                        <i class="fas fa-play-circle" style="font-size: 60px;"></i>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">How to use washing machine</h3>
+                    <div class="video-duration">5:24</div>
+                </div>
+            </div>
+
+            <div class="video-card" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                <div class="video-thumbnail">
+                    <i class="fas fa-broom"></i>
+                    <div class="play-overlay">
+                        <i class="fas fa-play-circle" style="font-size: 60px;"></i>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Cleaning after yourself</h3>
+                    <div class="video-duration">7:15</div>
+                </div>
+            </div>
+
+            <div class="video-card" data-video="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                <div class="video-thumbnail">
+                    <i class="fas fa-egg"></i>
+                    <div class="play-overlay">
+                        <i class="fas fa-play-circle" style="font-size: 60px;"></i>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">How to cook a scrambled egg</h3>
+                    <div class="video-duration">4:38</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="video-modal" id="videoModal">
+        <div class="video-modal-content">
+            <div class="video-container" id="videoPlayer">
+            </div>
+            <div class="close-modal" id="closeModal">
+                <i class="fas fa-times"></i>
+            </div>
+        </div>
+    </div>
+
+    <script src="video-training.js"></script>
+</body>
+</html>
